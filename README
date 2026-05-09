@@ -1,0 +1,13 @@
+# 🚀 Configuración del Proyecto
+
+Para poder abrir y ejecutar correctamente el proyecto, debes pegar cada uno de los siguientes comandos en la terminal.
+
+---
+
+## ✅ Paso 1: Reparar / actualizar pip
+
+```bash
+python -m ensurepip --upgrade
+python -m pip install --upgrade setuptools pip
+pip install kivy
+pip install kivymd
